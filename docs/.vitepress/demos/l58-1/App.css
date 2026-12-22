@@ -1,0 +1,53 @@
+.todo {
+  max-width: 32rem;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  font-family: system-ui, sans-serif;
+}
+
+.task-form,
+.task,
+.filter-bar {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.task-form {
+  flex: 1;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 0.5rem;
+}
+
+.filter-bar {
+  margin: 1rem 0;
+}
+
+.filter-bar button[aria-pressed="true"] {
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+.task-list {
+  list-style: none;
+  padding: 0;
+}
+
+.task {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #ddd;
+}
+
+.task-title {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+.done {
+  color: #6b6b6b;
+  text-decoration: line-through;
+}

@@ -1,0 +1,41 @@
+# React with TypeScript course
+
+A step-by-step course from first principles to production-ready React applications, in simple English. The lessons contain exercises with solutions, short demo videos and live React demos.
+
+**Read it online: https://react-typescript-course-mk.netlify.app**
+
+## Status
+
+| Module | Lessons |
+| --- | --- |
+| 1. Setup | 1–10 |
+| 2. JavaScript for React | 11–28 |
+| 3. TypeScript | 29–44 |
+| 4. React fundamentals, with Project 1 | 45–58 |
+
+Modules 5–15 are planned. The full roadmap is on the course site.
+
+## Run it on your computer
+
+You need Node.js 22.12 or later.
+
+```bash
+npm install
+npm run dev
+```
+
+## Structure
+
+| Path | Content |
+| --- | --- |
+| `docs/module-*/` | The lessons, one Markdown file each |
+| `docs/.vitepress/demos/` | Code of the live demos, copied from the lessons |
+| `docs/.vitepress/theme/` | The component that shows a live demo |
+| `docs/public/videos/` | Demo videos |
+| `tools/extract-demos.py` | Copies the demo code out of the lessons |
+
+The site is built with [VitePress](https://vitepress.dev) and published by Netlify.
+
+## Credits
+
+Written with Claude, an AI assistant by Anthropic.

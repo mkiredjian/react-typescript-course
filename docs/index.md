@@ -1,0 +1,133 @@
+# React with TypeScript course
+
+
+This course goes from first principles to production-ready React applications in 15 modules and 5 projects. It takes about 240 hours, or 6–7 months at 8–10 hours a week. Each lesson has its own page.
+
+[Start with Lesson 1 →](/module-1/lesson-01)
+
+## Course roadmap
+
+| Step | What you will learn | Hours |
+| --- | --- | --- |
+| Module 1: Setup | React, TypeScript, Node.js, VS Code, Vite, project structure, builds, debugging | 5 |
+| Module 2: JavaScript for React | Variables, functions, closures, arrays, modules, async code, immutability | 14 |
+| Module 3: TypeScript | Basic types, unions, narrowing, generics, utility types, API types | 16 |
+| Module 4: React fundamentals | Components, props, lists, events, state, simple forms | 20 |
+| **Project 1: To-do app** | Local state and local storage | 5 |
+| Module 5: Hooks | All important hooks, component lifecycle, custom hooks | 16 |
+| Module 6: Advanced React | Composition patterns, error boundaries, Suspense, performance | 14 |
+| Module 7: Routing | Nested routes, URL parameters, protected routes | 8 |
+| Module 8: APIs | Fetch, Axios, JWT, errors, pagination, TanStack Query | 16 |
+| **Project 2: Weather app** | External API, search, loading and error states | 5 |
+| Module 9: State management | Context, reducers, Redux Toolkit, Zustand | 10 |
+| Module 10: Styling and UI | CSS, Tailwind, Material UI, responsive design, accessibility | 12 |
+| **Project 3: E-commerce app** | Catalog, filters, cart, routing | 14 |
+| Module 11: Professional forms | React Hook Form, Zod, dynamic forms, file inputs | 8 |
+| Module 12: Testing and debugging | Vitest, Testing Library, Playwright, linting | 12 |
+| Module 13: Security and clean code | XSS, token storage, validation, SOLID | 6 |
+| Module 14: Architecture | Folder structure, features, avoiding needless complexity | 5 |
+| **Project 4: Admin dashboard** | Login, tables, forms, CRUD | 18 |
+| Module 15: Production | Builds, Vercel, Netlify, Nginx, CI/CD, Git | 7 |
+| **Project 5: Full-stack app** | Frontend, REST API, database, tests, deployment | 30 |
+
+## Module 1 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 1 | [What React is and why it is used](/module-1/lesson-01) |
+| 2 | [What TypeScript is, and JavaScript vs TypeScript](/module-1/lesson-02) |
+| 3 | [How React and TypeScript work together](/module-1/lesson-03) |
+| 4 | [Node.js and npm on Windows](/module-1/lesson-04) |
+| 5 | [VS Code and extensions](/module-1/lesson-05) |
+| 6 | [Creating a project with Vite and running it](/module-1/lesson-06) |
+| 7 | [Folder structure](/module-1/lesson-07) |
+| 8 | [package.json and dependencies](/module-1/lesson-08) |
+| 9 | [The build process](/module-1/lesson-09) |
+| 10 | [Debugging](/module-1/lesson-10) |
+
+## Module 2 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 11 | [Variables with let, const and var](/module-2/lesson-11) |
+| 12 | [Primitive and reference types](/module-2/lesson-12) |
+| 13 | [Strings and template literals](/module-2/lesson-13) |
+| 14 | [Arrays and objects](/module-2/lesson-14) |
+| 15 | [Functions and arrow functions](/module-2/lesson-15) |
+| 16 | [Scope and closures](/module-2/lesson-16) |
+| 17 | [Conditions and the ternary operator](/module-2/lesson-17) |
+| 18 | [Loops](/module-2/lesson-18) |
+| 19 | [map, filter, reduce, find, some and every](/module-2/lesson-19) |
+| 20 | [Destructuring](/module-2/lesson-20) |
+| 21 | [Spread and rest operators](/module-2/lesson-21) |
+| 22 | [Immutability](/module-2/lesson-22) |
+| 23 | [Optional chaining and nullish coalescing](/module-2/lesson-23) |
+| 24 | [Modules with import and export](/module-2/lesson-24) |
+| 25 | [Promises](/module-2/lesson-25) |
+| 26 | [async/await and error handling](/module-2/lesson-26) |
+| 27 | [The Fetch API](/module-2/lesson-27) |
+| 28 | [Events](/module-2/lesson-28) |
+
+## Module 3 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 29 | [Inference and basic types](/module-3/lesson-29) |
+| 30 | [Arrays and tuples](/module-3/lesson-30) |
+| 31 | [Objects, type aliases and interfaces](/module-3/lesson-31) |
+| 32 | [Handling null and undefined](/module-3/lesson-32) |
+| 33 | [Unions, literal types and intersections](/module-3/lesson-33) |
+| 34 | [Enums and their alternatives](/module-3/lesson-34) |
+| 35 | [any, unknown, never and void](/module-3/lesson-35) |
+| 36 | [Type narrowing and type guards](/module-3/lesson-36) |
+| 37 | [Discriminated unions](/module-3/lesson-37) |
+| 38 | [Typing functions](/module-3/lesson-38) |
+| 39 | [Generic functions](/module-3/lesson-39) |
+| 40 | [Generic types](/module-3/lesson-40) |
+| 41 | [keyof, typeof and indexed access](/module-3/lesson-41) |
+| 42 | [Utility types](/module-3/lesson-42) |
+| 43 | [Type assertions and satisfies](/module-3/lesson-43) |
+| 44 | [Async functions and API types](/module-3/lesson-44) |
+
+## Module 4 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 45 | [Components and JSX](/module-4/lesson-45) |
+| 46 | [Props](/module-4/lesson-46) |
+| 47 | [Children and composition](/module-4/lesson-47) |
+| 48 | [Conditional rendering](/module-4/lesson-48) |
+| 49 | [Lists and keys](/module-4/lesson-49) |
+| 50 | [Events in React](/module-4/lesson-50) |
+| 51 | [State with useState](/module-4/lesson-51) |
+| 52 | [How state updates really work](/module-4/lesson-52) |
+| 53 | [Updating objects and arrays in state](/module-4/lesson-53) |
+| 54 | [Controlled and uncontrolled inputs](/module-4/lesson-54) |
+| 55 | [Forms and validation](/module-4/lesson-55) |
+| 56 | [Lifting state up and component communication](/module-4/lesson-56) |
+| 57 | [Reusable components](/module-4/lesson-57) |
+| 58 | [Project 1, a to-do application](/module-4/lesson-58) |
+
+## Prerequisites and learning sequence
+
+- **You need:** basic programming knowledge, a Windows PC and a modern browser.
+- **Helpful:** a little HTML and CSS.
+- **Follow the order:** JavaScript, then TypeScript, then React, then hooks, then everything else. Many “React problems” are really JavaScript misunderstandings.
+- **Type the code yourself**, and try each exercise before you read its solution.
+
+## Library versions
+
+These are the npm releases as of 22 December 2026. Many online tutorials use older versions.
+
+| Library | Version |
+| --- | --- |
+| React | 19.3 |
+| TypeScript | 7.1 |
+| Vite | 8.4 |
+| React Router | 8.5 |
+| TanStack Query | 5.108 |
+| Redux Toolkit | 2.16 |
+| Zustand | 5.1 |
+| React Hook Form | 7.94 |
+| Zod | 4.6 |
+| Vitest | 5.1 |

@@ -1,0 +1,30 @@
+{
+  "name": "react-typescript-course",
+  "version": "1.0.0",
+  "description": "A step-by-step React and TypeScript course with live demos",
+  "scripts": {
+    "dev": "vitepress dev docs",
+    "build": "vitepress build docs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4"
+  },
+  "private": true,
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "overrides": {
+    "@docsearch/react": {
+      "react": "^19.3.1",
+      "react-dom": "^19.3.1"
+    },
+    "@docsearch/js": {
+      "react": "^19.3.1",
+      "react-dom": "^19.3.1"
+    }
+  },
+  "engines": {
+    "node": ">=22.12"
+  }
+}
