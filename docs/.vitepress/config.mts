@@ -42,7 +42,10 @@ export default defineConfig({
     },
   },
   vite: { esbuild: { jsx: "automatic" } },
-  head: [["meta", { name: "robots", content: "noindex" }]],
+  head: [
+    ["meta", { name: "robots", content: "noindex" }],
+    ["link", { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" }],
+  ],
   themeConfig: {
     search: { provider: "local" },
     outline: [2, 3],

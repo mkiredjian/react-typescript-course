@@ -1,8 +1,10 @@
 <script setup lang="ts">
+import { useData } from "vitepress";
 import { onBeforeUnmount, onMounted, ref } from "vue";
 
 const props = defineProps<{ name: string }>();
 const host = ref<HTMLElement>();
+const { title } = useData();
 const failed = ref(false);
 let root: { unmount: () => void } | undefined;
 
@@ -57,7 +59,13 @@ onMounted(async () => {
   }
 });
 
-onBeforeUnmount(() => root?.unmount());
+onBeforeUnmount(() => {
+  root?.unmount();
+  // A demo may have changed the tab title. Show the title of the new page again.
+  setTimeout(() => {
+    document.title = title.value;
+  });
+});
 </script>
 
 <template>
