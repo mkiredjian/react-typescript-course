@@ -126,6 +126,22 @@ This course goes from first principles to production-ready React applications in
 | 70 | [Custom hooks](/module-5/lesson-70) |
 | 71 | [Custom hooks in practice, and a mini-project](/module-5/lesson-71) |
 
+## Module 6 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 72 | [Component architecture](/module-6/lesson-72) |
+| 73 | [Compound components](/module-6/lesson-73) |
+| 74 | [Higher-order components and render props](/module-6/lesson-74) |
+| 75 | [Portals and dialogs](/module-6/lesson-75) |
+| 76 | [Error boundaries](/module-6/lesson-76) |
+| 77 | [Code splitting with lazy and Suspense](/module-6/lesson-77) |
+| 78 | [Suspense for data, and transitions](/module-6/lesson-78) |
+| 79 | [Finding and fixing slow renders](/module-6/lesson-79) |
+| 80 | [Long lists](/module-6/lesson-80) |
+| 81 | [Advanced TypeScript patterns in React](/module-6/lesson-81) |
+| 82 | [Architecture of hooks, and a notification system](/module-6/lesson-82) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.

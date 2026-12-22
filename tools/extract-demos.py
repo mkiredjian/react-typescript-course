@@ -10,14 +10,14 @@ def needed(files,entry):
         k=todo.pop()
         if k in seen: continue
         seen.add(k)
-        for m in re.findall(r'(?:from|import) "\./([\w.]+)"',files[k]):
+        for m in re.findall(r'(?:from |import |import\()"\./([\w.]+)"',files[k]):
             todo+=[c for c in (m,m+'.tsx',m+'.ts') if c in files]
     return {k:files[k] for k in seen}
 n=0
 for f in sorted(glob.glob(ROOT+'/docs/module-*/*.md')):
     t=open(f).read();L=re.search(r'lesson-(\d+)',f).group(1);files={}
     # In project lessons the demo comes first and its code later
-    for early in ('l58-1/App','l71-2/FocusTimer'):
+    for early in ('l58-1/App','l71-2/FocusTimer','l82-1/App'):
         tag=f'<LiveDemo name="{early}" />'
         if tag in t: t=t.replace(tag,'',1)+'\n'+tag
     if int(L)<45: continue

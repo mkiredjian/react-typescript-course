@@ -13,8 +13,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 3. TypeScript | 29–44 |
 | 4. React fundamentals, with Project 1 | 45–58 |
 | 5. Hooks | 59–71 |
+| 6. Advanced React | 72–82 |
 
-Modules 6–15 are planned. The full roadmap is on the course site.
+Modules 7–15 are planned. The full roadmap is on the course site.
 
 ## Run it on your computer
 
