@@ -172,6 +172,7 @@ This course goes from first principles to production-ready React applications in
 | 101 | [Refreshing tokens, and a complete login](/module-8/lesson-101) |
 | 102 | [Reliable requests, CORS and the development proxy](/module-8/lesson-102) |
 | 103 | [Mini-project, a product manager](/module-8/lesson-103) |
+| 104 | [Project 2, a weather app](/module-8/lesson-104) |
 
 ## Prerequisites and learning sequence
 

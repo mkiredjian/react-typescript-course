@@ -1,0 +1,44 @@
+.weather-app {
+  display: grid;
+  gap: 8px;
+}
+
+.plain-list,
+.forecast {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.chip {
+  display: inline-block;
+  margin-right: 12px;
+}
+
+.current {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.big-icon {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.temperature {
+  font-size: 36px;
+  line-height: 1.2;
+}
+
+.forecast {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(80px, 1fr));
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.forecast li {
+  display: grid;
+  justify-items: center;
+}

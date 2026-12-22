@@ -511,6 +511,6 @@ MSW 3 is used here. In older tutorials, `http` is imported from `"msw"` and not 
 4. So that data in the cache of one test can't influence the next one.
 :::
 
-## Module 8 is complete
+## What is next?
 
-Your apps can now talk to real servers, with a cache, a login and good error messages. The next step is **Project 2**, a weather app with real data from a public API.
+Your apps can now talk to real servers, with a cache, a login and good error messages. The last lesson of this module is **Project 2**, a weather app with real data from a public API.
