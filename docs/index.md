@@ -156,6 +156,23 @@ This course goes from first principles to production-ready React applications in
 | 90 | [Routing in real apps](/module-7/lesson-90) |
 | 91 | [Mini-project, a course platform with routes](/module-7/lesson-91) |
 
+## Module 8 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 92 | [REST APIs, and a server to practice with](/module-8/lesson-92) |
+| 93 | [A typed API layer with fetch](/module-8/lesson-93) |
+| 94 | [Creating, changing and deleting data](/module-8/lesson-94) |
+| 95 | [Axios](/module-8/lesson-95) |
+| 96 | [TanStack Query, loading data](/module-8/lesson-96) |
+| 97 | [Query keys and fresh data](/module-8/lesson-97) |
+| 98 | [Mutations](/module-8/lesson-98) |
+| 99 | [Pagination and infinite lists](/module-8/lesson-99) |
+| 100 | [Login with JWT](/module-8/lesson-100) |
+| 101 | [Refreshing tokens, and a complete login](/module-8/lesson-101) |
+| 102 | [Reliable requests, CORS and the development proxy](/module-8/lesson-102) |
+| 103 | [Mini-project, a product manager](/module-8/lesson-103) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.

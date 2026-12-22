@@ -15,8 +15,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 5. Hooks | 59–71 |
 | 6. Advanced React | 72–82 |
 | 7. Routing | 83–91 |
+| 8. APIs | 92–103 |
 
-Modules 8–15 are planned. The full roadmap is on the course site.
+Modules 9–15 are planned. The full roadmap is on the course site.
 
 ## Run it on your computer
 

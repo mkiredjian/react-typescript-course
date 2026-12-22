@@ -12,6 +12,7 @@ const moduleNames: Record<string, string> = {
   "module-5": "Module 5: Hooks",
   "module-6": "Module 6: Advanced React",
   "module-7": "Module 7: Routing",
+  "module-8": "Module 8: APIs",
 };
 
 // The sidebar is built from the first heading of each lesson file.
@@ -20,7 +21,7 @@ const modules = Object.entries(moduleNames).map(([folder, text]) => ({
   collapsed: true,
   items: readdirSync(`${docs}/${folder}`)
     .filter((file) => file.endsWith(".md"))
-    .sort()
+    .sort((a, b) => a.localeCompare(b, "en", { numeric: true }))
     .map((file) => {
       const title = readFileSync(`${docs}/${folder}/${file}`, "utf8").split("\n")[0];
       return {
