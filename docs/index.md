@@ -142,6 +142,20 @@ This course goes from first principles to production-ready React applications in
 | 81 | [Advanced TypeScript patterns in React](/module-6/lesson-81) |
 | 82 | [Architecture of hooks, and a notification system](/module-6/lesson-82) |
 
+## Module 7 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 83 | [What routing is, and your first routes](/module-7/lesson-83) |
+| 84 | [Links and navigation](/module-7/lesson-84) |
+| 85 | [Nested routes and layouts](/module-7/lesson-85) |
+| 86 | [URL parameters](/module-7/lesson-86) |
+| 87 | [Search parameters](/module-7/lesson-87) |
+| 88 | [Protected routes and login](/module-7/lesson-88) |
+| 89 | [Loading data with the router](/module-7/lesson-89) |
+| 90 | [Routing in real apps](/module-7/lesson-90) |
+| 91 | [Mini-project, a course platform with routes](/module-7/lesson-91) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.

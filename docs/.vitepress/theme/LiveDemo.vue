@@ -21,6 +21,7 @@ const baseCss = `
   button:disabled { opacity: .55; cursor: not-allowed; }
   button[aria-pressed="true"] { background: var(--vp-c-brand-soft); border-color: var(--vp-c-brand-1); }
   :focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 1px; }
+  a { color: var(--vp-c-brand-1); }
   .card { border: 1px solid var(--vp-c-divider); border-radius: 8px; padding: 10px 14px; margin: 8px 0; background: var(--vp-c-bg); }
   .row { display: flex; justify-content: space-between; align-items: center; }
   .error { color: var(--vp-c-danger-1); margin: 2px 0; min-height: 1.4em; font-size: 14px; }

@@ -11,6 +11,7 @@ const moduleNames: Record<string, string> = {
   "module-4": "Module 4: React fundamentals",
   "module-5": "Module 5: Hooks",
   "module-6": "Module 6: Advanced React",
+  "module-7": "Module 7: Routing",
 };
 
 // The sidebar is built from the first heading of each lesson file.

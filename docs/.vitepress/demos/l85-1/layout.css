@@ -1,0 +1,8 @@
+nav a {
+  margin-right: 12px;
+}
+
+nav a.active {
+  font-weight: 700;
+  text-decoration: none;
+}
