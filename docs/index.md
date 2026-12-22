@@ -108,6 +108,24 @@ This course goes from first principles to production-ready React applications in
 | 57 | [Reusable components](/module-4/lesson-57) |
 | 58 | [Project 1, a to-do application](/module-4/lesson-58) |
 
+## Module 5 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 59 | [How React renders, and the rules of hooks](/module-5/lesson-59) |
+| 60 | [useEffect](/module-5/lesson-60) |
+| 61 | [Loading data with useEffect](/module-5/lesson-61) |
+| 62 | [You might not need an effect](/module-5/lesson-62) |
+| 63 | [useRef](/module-5/lesson-63) |
+| 64 | [useReducer](/module-5/lesson-64) |
+| 65 | [useContext](/module-5/lesson-65) |
+| 66 | [Reducer and context together](/module-5/lesson-66) |
+| 67 | [useMemo](/module-5/lesson-67) |
+| 68 | [useCallback and memo](/module-5/lesson-68) |
+| 69 | [useId and other hooks](/module-5/lesson-69) |
+| 70 | [Custom hooks](/module-5/lesson-70) |
+| 71 | [Custom hooks in practice, and a mini-project](/module-5/lesson-71) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
