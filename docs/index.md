@@ -251,6 +251,17 @@ This course goes from first principles to production-ready React applications in
 | 155 | [Performance, the rules that matter](/module-13/lesson-155) |
 | 156 | [Mini-project, review and rebuild](/module-13/lesson-156) |
 
+## Module 14 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 157 | [Which folder for which file?](/module-14/lesson-157) |
+| 158 | [Features with clear borders](/module-14/lesson-158) |
+| 159 | [The layers inside a feature](/module-14/lesson-159) |
+| 160 | [How features work together](/module-14/lesson-160) |
+| 161 | [Decisions, and avoiding needless complexity](/module-14/lesson-161) |
+| 162 | [Mini-project, tidy up and extend](/module-14/lesson-162) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
