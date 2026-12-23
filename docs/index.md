@@ -206,6 +206,18 @@ This course goes from first principles to production-ready React applications in
 | 125 | [Project 3, product page and cart](/module-10/lesson-125) |
 | 126 | [Project 3, checkout and tests](/module-10/lesson-126) |
 
+## Module 11 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 127 | [React Hook Form, the first form](/module-11/lesson-127) |
+| 128 | [Zod, describing and checking data](/module-11/lesson-128) |
+| 129 | [React Hook Form with Zod, and errors from the server](/module-11/lesson-129) |
+| 130 | [Reusable fields and special inputs](/module-11/lesson-130) |
+| 131 | [Dynamic forms](/module-11/lesson-131) |
+| 132 | [Files](/module-11/lesson-132) |
+| 133 | [Mini-project, a job application in several steps](/module-11/lesson-133) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
