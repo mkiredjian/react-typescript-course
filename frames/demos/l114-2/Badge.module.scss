@@ -1,0 +1,25 @@
+@use "sass:color";
+
+$colors: (
+  "info": #1d4ed8,
+  "success": #15803d,
+  "warning": #b45309,
+);
+
+@mixin pill($padding: 4px) {
+  padding: $padding ($padding * 2.5);
+  border-radius: 999px;
+}
+
+.badge {
+  @include pill;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+@each $name, $value in $colors {
+  .#{$name} {
+    background: color.mix($value, white, 15%);
+    color: color.mix($value, black, 85%);
+  }
+}

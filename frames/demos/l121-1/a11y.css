@@ -1,0 +1,52 @@
+.pair {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.box {
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 12px;
+}
+
+.box .title {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.box .field {
+  display: block;
+  margin-bottom: 8px;
+}
+
+.box input {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.box .action {
+  display: inline-block;
+  padding: 8px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #0f766e;
+  color: white;
+  font: inherit;
+  cursor: pointer;
+}
+
+.box .action:focus-visible,
+.box input:focus-visible {
+  outline: 3px solid #f59e0b;
+  outline-offset: 2px;
+}
+
+.error-text {
+  color: #b91c1c;
+}

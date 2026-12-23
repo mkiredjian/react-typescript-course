@@ -1,0 +1,79 @@
+.shop {
+  --space: 16px;
+  max-width: 1100px;
+  margin-inline: auto;
+}
+
+.shop h1 {
+  margin: 0;
+  font-size: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+}
+
+.shop header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space);
+}
+
+.shop .layout {
+  display: grid;
+  gap: var(--space);
+  margin-top: var(--space);
+}
+
+.shop .filters {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+}
+
+.shop .filters button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 1px solid #9ca3af;
+  border-radius: 999px;
+  background: white;
+  font: inherit;
+}
+
+.shop .cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.shop .cards li {
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+}
+
+.shop .picture {
+  aspect-ratio: 4 / 3;
+  background: linear-gradient(135deg, var(--from), var(--to));
+}
+
+.shop .cards p {
+  margin: 0;
+  padding: 12px;
+}
+
+@media (width >= 700px) {
+  .shop {
+    --space: 24px;
+  }
+
+  .shop .layout {
+    grid-template-columns: 160px 1fr;
+  }
+
+  .shop .filters {
+    flex-direction: column;
+  }
+}

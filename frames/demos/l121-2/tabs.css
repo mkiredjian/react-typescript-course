@@ -1,0 +1,28 @@
+.tablist {
+  display: flex;
+  gap: 4px;
+  border-bottom: 1px solid #d1d5db;
+}
+
+.tablist button {
+  padding: 8px 16px;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+}
+
+.tablist button[aria-selected="true"] {
+  border-color: #0f766e;
+  font-weight: 700;
+}
+
+.tablist button:focus-visible,
+.tabpanel:focus-visible {
+  outline: 3px solid #f59e0b;
+}
+
+.tabpanel {
+  padding: 16px 8px;
+}

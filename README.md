@@ -17,8 +17,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 7. Routing | 83–91 |
 | 8. APIs, with Project 2 | 92–104 |
 | 9. State management | 105–112 |
+| 10. Styling and UI | 113–122 |
 
-Modules 10–15 are planned. The full roadmap is on the course site.
+Modules 11–15 are planned. The full roadmap is on the course site.
 
 ## Run it on your computer
 
@@ -35,7 +36,8 @@ npm run dev
 | --- | --- |
 | `docs/module-*/` | The lessons, one Markdown file each |
 | `docs/.vitepress/demos/` | Code of the live demos, copied from the lessons |
-| `docs/.vitepress/theme/` | The component that shows a live demo |
+| `frames/` | Demos that are shown as a page of their own, with different screen sizes |
+| `docs/.vitepress/theme/` | The components that show the live demos |
 | `docs/public/videos/` | Demo videos |
 | `tools/extract-demos.py` | Copies the demo code out of the lessons |
 

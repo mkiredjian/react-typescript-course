@@ -1,0 +1,21 @@
+.stage {
+  display: flex;
+  gap: 8px;
+  height: 200px;
+  margin-top: 16px;
+  padding: 8px;
+  border: 2px dashed #9ca3af;
+}
+
+.stage div {
+  display: grid;
+  place-items: center;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: #0f766e;
+  color: white;
+}
+
+.stage div:nth-child(2) {
+  padding-block: 24px;
+}

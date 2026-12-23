@@ -1,0 +1,33 @@
+.slot {
+  container-type: inline-size;
+}
+
+.profile {
+  display: grid;
+  gap: 12px;
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  text-align: center;
+  justify-items: center;
+}
+
+.profile .avatar {
+  width: 64px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #0f766e;
+}
+
+.profile p {
+  margin: 0;
+}
+
+@container (width >= 320px) {
+  .profile {
+    grid-template-columns: auto 1fr;
+    align-items: center;
+    justify-items: start;
+    text-align: left;
+  }
+}

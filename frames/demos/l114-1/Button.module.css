@@ -1,0 +1,43 @@
+.button {
+  padding: 8px 16px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:focus-visible {
+  outline: 3px solid #99f6e4;
+  outline-offset: 2px;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.primary {
+  background: #0f766e;
+  color: white;
+}
+
+.primary:hover:not(:disabled) {
+  background: #115e59;
+}
+
+.secondary {
+  border-color: #9ca3af;
+  background: white;
+  color: #1f2937;
+}
+
+.danger {
+  background: #b91c1c;
+  color: white;
+}
+
+.large {
+  padding: 12px 24px;
+  font-size: 1.125rem;
+}

@@ -1,0 +1,50 @@
+.page {
+  display: grid;
+  grid-template:
+    "header header" auto
+    "menu   main" 1fr
+    "footer footer" auto / 140px 1fr;
+  gap: 12px;
+  min-height: 320px;
+}
+
+.page > * {
+  padding: 12px;
+  border-radius: 8px;
+  background: #f0fdfa;
+}
+
+.page header {
+  grid-area: header;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.page header button {
+  margin-left: auto;
+}
+
+.page nav {
+  grid-area: menu;
+}
+
+.page main {
+  grid-area: main;
+}
+
+.page footer {
+  grid-area: footer;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+}
+
+.cards div {
+  padding: 12px;
+  border-radius: 8px;
+  background: white;
+}

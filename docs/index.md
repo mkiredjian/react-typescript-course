@@ -187,6 +187,21 @@ This course goes from first principles to production-ready React applications in
 | 111 | [Zustand in practice](/module-9/lesson-111) |
 | 112 | [Which one? And a mini-project](/module-9/lesson-112) |
 
+## Module 10 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 113 | [CSS in React](/module-10/lesson-113) |
+| 114 | [CSS Modules and Sass](/module-10/lesson-114) |
+| 115 | [Layout with Flexbox and Grid](/module-10/lesson-115) |
+| 116 | [Responsive design](/module-10/lesson-116) |
+| 117 | [Tailwind CSS](/module-10/lesson-117) |
+| 118 | [Tailwind in components, and dark mode](/module-10/lesson-118) |
+| 119 | [styled-components, and which way is the best](/module-10/lesson-119) |
+| 120 | [Material UI](/module-10/lesson-120) |
+| 121 | [Accessibility](/module-10/lesson-121) |
+| 122 | [Mini-project, a course catalog](/module-10/lesson-122) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
