@@ -267,6 +267,18 @@ This course goes from first principles to production-ready React applications in
 | 166 | [Project 4, create, edit and delete](/module-14/lesson-166) |
 | 167 | [Project 4, statistics, team and tests](/module-14/lesson-167) |
 
+## Module 15 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 168 | [The production build](/module-15/lesson-168) |
+| 169 | [Different environments](/module-15/lesson-169) |
+| 170 | [Publishing with Netlify and Vercel](/module-15/lesson-170) |
+| 171 | [Your own server with Nginx](/module-15/lesson-171) |
+| 172 | [Working with Git and GitHub](/module-15/lesson-172) |
+| 173 | [Automatic checks and releases (CI/CD)](/module-15/lesson-173) |
+| 174 | [After the release](/module-15/lesson-174) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
