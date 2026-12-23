@@ -465,6 +465,6 @@ it("has no accessibility problems that axe can find", async () => {
 4. Not necessarily. It only means that the checkable part is correct.
 :::
 
-## Module 10 is complete
+## What is next?
 
-Your apps can now look good and work for everybody. It is time for something larger: **Project 3**, an online shop with a catalog, filters, a cart and a checkout.
+Your apps can now look good and work for everybody. The last four lessons of this module are something larger: **Project 3**, an online shop with a catalog, filters, a cart and a checkout.

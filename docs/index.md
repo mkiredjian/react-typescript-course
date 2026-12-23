@@ -201,6 +201,10 @@ This course goes from first principles to production-ready React applications in
 | 120 | [Material UI](/module-10/lesson-120) |
 | 121 | [Accessibility](/module-10/lesson-121) |
 | 122 | [Mini-project, a course catalog](/module-10/lesson-122) |
+| 123 | [Project 3, an online shop: plan and foundation](/module-10/lesson-123) |
+| 124 | [Project 3, the catalog](/module-10/lesson-124) |
+| 125 | [Project 3, product page and cart](/module-10/lesson-125) |
+| 126 | [Project 3, checkout and tests](/module-10/lesson-126) |
 
 ## Prerequisites and learning sequence
 

@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 
-const props = defineProps<{ name: string; sizes?: boolean; minHeight?: string }>();
+const props = defineProps<{ name: string; sizes?: boolean; minHeight?: string; reuse?: boolean }>();
 const sizes = { Phone: 360, Tablet: 768, Desktop: 1200 } as const;
 
 const box = ref<HTMLElement>();
