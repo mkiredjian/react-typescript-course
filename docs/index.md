@@ -235,6 +235,22 @@ This course goes from first principles to production-ready React applications in
 | 144 | [Finding bugs in React apps](/module-12/lesson-144) |
 | 145 | [Bug hunt, repair a broken app](/module-12/lesson-145) |
 
+## Module 13 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 146 | [Never trust the browser](/module-13/lesson-146) |
+| 147 | [XSS, foreign code in your page](/module-13/lesson-147) |
+| 148 | [Secure login, and where the token lives](/module-13/lesson-148) |
+| 149 | [Secrets, environment variables and the build](/module-13/lesson-149) |
+| 150 | [Input validation and safe communication](/module-13/lesson-150) |
+| 151 | [Safe dependencies](/module-13/lesson-151) |
+| 152 | [Error handling with a plan](/module-13/lesson-152) |
+| 153 | [Clean code](/module-13/lesson-153) |
+| 154 | [SOLID in React](/module-13/lesson-154) |
+| 155 | [Performance, the rules that matter](/module-13/lesson-155) |
+| 156 | [Mini-project, review and rebuild](/module-13/lesson-156) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
