@@ -218,6 +218,23 @@ This course goes from first principles to production-ready React applications in
 | 132 | [Files](/module-11/lesson-132) |
 | 133 | [Mini-project, a job application in several steps](/module-11/lesson-133) |
 
+## Module 12 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 134 | [Why we test, and the first unit tests](/module-12/lesson-134) |
+| 135 | [Many cases, time, and replaced functions](/module-12/lesson-135) |
+| 136 | [Testing components with Testing Library](/module-12/lesson-136) |
+| 137 | [Testing custom hooks and context](/module-12/lesson-137) |
+| 138 | [Testing screens that load data](/module-12/lesson-138) |
+| 139 | [Good tests, test first, coverage and a real browser](/module-12/lesson-139) |
+| 140 | [End-to-end tests with Playwright](/module-12/lesson-140) |
+| 141 | [Playwright for difficult cases](/module-12/lesson-141) |
+| 142 | [Reading TypeScript errors](/module-12/lesson-142) |
+| 143 | [Oxlint, ESLint and Prettier](/module-12/lesson-143) |
+| 144 | [Finding bugs in React apps](/module-12/lesson-144) |
+| 145 | [Bug hunt, repair a broken app](/module-12/lesson-145) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
@@ -241,3 +258,4 @@ These are the npm releases as of 22 December 2026. Many online tutorials use old
 | React Hook Form | 7.94 |
 | Zod | 4.6 |
 | Vitest | 5.1 |
+| Playwright | 1.66 |

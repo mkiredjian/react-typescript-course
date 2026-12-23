@@ -19,8 +19,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 9. State management | 105–112 |
 | 10. Styling and UI, with Project 3 | 113–126 |
 | 11. Professional forms | 127–133 |
+| 12. Testing and debugging | 134–145 |
 
-Modules 12–15 are planned. The full roadmap is on the course site.
+Modules 13–15 are planned. The full roadmap is on the course site.
 
 ## Run it on your computer
 

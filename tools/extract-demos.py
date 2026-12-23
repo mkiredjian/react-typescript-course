@@ -21,9 +21,9 @@ shared={} # helpers of lessons 83 and 92 that later demos use again
 for f in sorted(glob.glob(ROOT+'/docs/module-*/*.md'),key=lambda f:int(re.search(r'lesson-(\d+)',f).group(1))):
     t=open(f).read();L=re.search(r'lesson-(\d+)',f).group(1);
     # The lessons of a project continue with the files of the lesson before
-    if int(L) not in (124,125,126): files=dict(shared)
+    if int(L) not in (124,125,126,*range(135,143)): files=dict(shared)
     # In project lessons the demo comes first and its code later
-    for early in ('l58-1/App','l71-2/FocusTimer','l82-1/App','l91-1/CourseDemo','l103-1/ManagerDemo','l104-1/WeatherDemo','l112-1/BoardDemo','l122-1/CatalogPage','l124-1/CatalogDemo','l125-1/CartDemo','l126-1/ShopDemo','l133-1/ApplicationForm'):
+    for early in ('l58-1/App','l71-2/FocusTimer','l82-1/App','l91-1/CourseDemo','l103-1/ManagerDemo','l104-1/WeatherDemo','l112-1/BoardDemo','l122-1/CatalogPage','l124-1/CatalogDemo','l125-1/CartDemo','l126-1/ShopDemo','l133-1/ApplicationForm','l138-1/TicketDemo','l145-1/BrokenApp','l145-2/App'):
         tag=re.search(f'<(?:LiveDemo|DemoFrame) name="{early}"[^>]*/>',t)
         if tag and ' reuse' not in tag.group(0): t=t.replace(tag.group(0),'',1)+'\n'+tag.group(0)
     if int(L)<45: continue

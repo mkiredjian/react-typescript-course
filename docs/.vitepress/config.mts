@@ -16,6 +16,7 @@ const moduleNames: Record<string, string> = {
   "module-9": "Module 9: State management",
   "module-10": "Module 10: Styling and UI",
   "module-11": "Module 11: Professional forms",
+  "module-12": "Module 12: Testing and debugging",
 };
 
 // The sidebar is built from the first heading of each lesson file.
