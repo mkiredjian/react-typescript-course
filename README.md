@@ -22,9 +22,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 12. Testing and debugging | 134–145 |
 | 13. Security and clean code | 146–156 |
 | 14. Architecture, with Project 4 | 157–167 |
-| 15. Production | 168–174 |
+| 15. Production, with Project 5 | 168–180 |
 
-Project 5 is planned. The full roadmap is on the course site.
+The course is complete: 180 lessons and 5 projects. The full roadmap is on the course site.
 
 ## Run it on your computer
 

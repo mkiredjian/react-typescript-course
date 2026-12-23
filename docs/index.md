@@ -278,6 +278,12 @@ This course goes from first principles to production-ready React applications in
 | 172 | [Working with Git and GitHub](/module-15/lesson-172) |
 | 173 | [Automatic checks and releases (CI/CD)](/module-15/lesson-173) |
 | 174 | [After the release](/module-15/lesson-174) |
+| 175 | [Project 5, a full-stack app: plan and data](/module-15/lesson-175) |
+| 176 | [Project 5, the data layer](/module-15/lesson-176) |
+| 177 | [Project 5, the REST API with login](/module-15/lesson-177) |
+| 178 | [Project 5, login and boards in React](/module-15/lesson-178) |
+| 179 | [Project 5, the task board](/module-15/lesson-179) |
+| 180 | [Project 5, testing and going online](/module-15/lesson-180) |
 
 ## Prerequisites and learning sequence
 
@@ -301,5 +307,6 @@ These are the npm releases as of 22 December 2026. Many online tutorials use old
 | Zustand | 5.1 |
 | React Hook Form | 7.94 |
 | Zod | 4.6 |
+| Hono (Project 5) | 5.0 |
 | Vitest | 5.1 |
 | Playwright | 1.66 |
