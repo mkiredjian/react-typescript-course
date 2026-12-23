@@ -261,6 +261,11 @@ This course goes from first principles to production-ready React applications in
 | 160 | [How features work together](/module-14/lesson-160) |
 | 161 | [Decisions, and avoiding needless complexity](/module-14/lesson-161) |
 | 162 | [Mini-project, tidy up and extend](/module-14/lesson-162) |
+| 163 | [Project 4, an admin dashboard: plan and foundation](/module-14/lesson-163) |
+| 164 | [Project 4, login, roles and the frame](/module-14/lesson-164) |
+| 165 | [Project 4, the customer table](/module-14/lesson-165) |
+| 166 | [Project 4, create, edit and delete](/module-14/lesson-166) |
+| 167 | [Project 4, statistics, team and tests](/module-14/lesson-167) |
 
 ## Prerequisites and learning sequence
 

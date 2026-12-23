@@ -1,20 +1,31 @@
 <script setup lang="ts">
 import { computed, onBeforeUnmount, onMounted, ref } from "vue";
 
-const props = defineProps<{ name: string; sizes?: boolean; minHeight?: string; reuse?: boolean }>();
+const props = defineProps<{
+  name: string;
+  sizes?: boolean;
+  minHeight?: string;
+  reuse?: boolean;
+  /** Keeps the height, so that dialogs and messages stay visible. The page scrolls inside. */
+  fixedHeight?: boolean;
+}>();
 const sizes = { Phone: 360, Tablet: 768, Desktop: 1200 } as const;
 
 const box = ref<HTMLElement>();
 const frame = ref<HTMLIFrameElement>();
 const selected = ref<keyof typeof sizes | "Fit">(props.sizes ? "Phone" : "Fit");
 const boxWidth = ref(0);
-const height = ref(Number(props.minHeight ?? 60));
+const contentHeight = ref(Number(props.minHeight ?? 60));
 const isVisible = ref(false);
 
 const width = computed(() =>
   selected.value === "Fit" ? boxWidth.value : sizes[selected.value],
 );
 const scale = computed(() => Math.min(1, boxWidth.value / width.value || 1));
+
+const height = computed(() =>
+  props.fixedHeight ? Number(props.minHeight ?? 600) / scale.value : contentHeight.value,
+);
 
 let boxObserver: ResizeObserver | undefined;
 let contentObserver: ResizeObserver | undefined;
@@ -41,7 +52,7 @@ function watchContent() {
   contentObserver = new ResizeObserver(() => {
     const style = page.defaultView!.getComputedStyle(page.body);
     const margins = parseFloat(style.marginTop) + parseFloat(style.marginBottom);
-    height.value = Math.max(
+    contentHeight.value = Math.max(
       Number(props.minHeight ?? 60),
       Math.ceil(page.body.getBoundingClientRect().height + margins),
     );
