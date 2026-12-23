@@ -251,7 +251,7 @@ Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'
 | `frame-ancestors 'none'` | Nobody may show my page inside their page |
 | `'unsafe-inline'` for styles | Needed by libraries such as styled-components and MUI |
 
-A built Vite app has its code in files, so `script-src 'self'` works well. Start with the header `Content-Security-Policy-Report-Only`. It blocks nothing, and only reports what **would** be blocked. In Module 15, you see where to write such headers. This website already sends three simple ones. You find them in the Network tab, if you click the first line and look at "Response Headers".
+A built Vite app has its code in files, so `script-src 'self'` works well. Start with the header `Content-Security-Policy-Report-Only`. It blocks nothing, and only reports what **would** be blocked. In Module 15, you see where to write such headers. This website already sends three simple ones: `X-Content-Type-Options`, `Referrer-Policy` and `X-Frame-Options` (the older form of `frame-ancestors`). You find them in the Network tab, if you click the first line and look at "Response Headers".
 
 ## Common mistakes
 
