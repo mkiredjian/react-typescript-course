@@ -174,6 +174,19 @@ This course goes from first principles to production-ready React applications in
 | 103 | [Mini-project, a product manager](/module-8/lesson-103) |
 | 104 | [Project 2, a weather app](/module-8/lesson-104) |
 
+## Module 9 lessons
+
+| Lesson | Topic |
+| --- | --- |
+| 105 | [Kinds of state, and where they belong](/module-9/lesson-105) |
+| 106 | [The limits of context, and how a store works](/module-9/lesson-106) |
+| 107 | [Redux Toolkit, the first store](/module-9/lesson-107) |
+| 108 | [Selectors and a good structure](/module-9/lesson-108) |
+| 109 | [Requests and side effects in Redux](/module-9/lesson-109) |
+| 110 | [Zustand](/module-9/lesson-110) |
+| 111 | [Zustand in practice](/module-9/lesson-111) |
+| 112 | [Which one? And a mini-project](/module-9/lesson-112) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.

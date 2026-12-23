@@ -18,7 +18,7 @@ shared={} # helpers of lessons 83 and 92 that later demos use again
 for f in sorted(glob.glob(ROOT+'/docs/module-*/*.md'),key=lambda f:int(re.search(r'lesson-(\d+)',f).group(1))):
     t=open(f).read();L=re.search(r'lesson-(\d+)',f).group(1);files=dict(shared)
     # In project lessons the demo comes first and its code later
-    for early in ('l58-1/App','l71-2/FocusTimer','l82-1/App','l91-1/CourseDemo','l103-1/ManagerDemo','l104-1/WeatherDemo'):
+    for early in ('l58-1/App','l71-2/FocusTimer','l82-1/App','l91-1/CourseDemo','l103-1/ManagerDemo','l104-1/WeatherDemo','l112-1/BoardDemo'):
         tag=f'<LiveDemo name="{early}" />'
         if tag in t: t=t.replace(tag,'',1)+'\n'+tag
     if int(L)<45: continue
