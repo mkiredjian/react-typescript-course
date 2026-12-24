@@ -56,7 +56,7 @@ You can also create your own account here. Everything is forgotten after a reloa
 | Frontend | React, React Router, TanStack Query, React Hook Form, Tailwind | As in Project 4 |
 | Deployment | One Docker container | The server also delivers the frontend |
 
-**Why not Spring Boot?** For you, it would be the natural choice, and everything in this project can be built with it. Here, we stay in one language, so that you see what "full-stack TypeScript" means. Each lesson says how the same thing is called in Spring.
+**Why not Spring Boot?** For you, it would be the natural choice, and everything in this project can be built with it. Here, we stay in one language, so that you see what "full-stack TypeScript" means. Each lesson says how the same thing is called in Spring. And as an extra, [Module 16](/module-16/lesson-181) builds the same API with Spring Boot.
 
 **Is SQLite good enough?** For an internal tool with some hundred users, yes. It is limited to **one** server, because the database is a file on its disk. If you need several servers, you take PostgreSQL. Thanks to the `Store` interface, only one file changes then.
 

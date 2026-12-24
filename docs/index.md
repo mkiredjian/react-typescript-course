@@ -29,6 +29,7 @@ This course goes from first principles to production-ready React applications in
 | **Project 4: Admin dashboard** | Login, tables, forms, CRUD | 18 |
 | Module 15: Production | Builds, Vercel, Netlify, Nginx, CI/CD, Git | 7 |
 | **Project 5: Full-stack app** | Frontend, REST API, database, tests, deployment | 30 |
+| Module 16: Extra, Spring Boot | The backend of Project 5 in Java | 6 |
 
 ## Module 1 lessons
 
@@ -285,6 +286,15 @@ This course goes from first principles to production-ready React applications in
 | 179 | [Project 5, the task board](/module-15/lesson-179) |
 | 180 | [Project 5, testing and going online](/module-15/lesson-180) |
 
+## Module 16 lessons (extra for Java developers)
+
+| Lesson | Topic |
+| --- | --- |
+| 181 | [The same API with Spring Boot: start and database](/module-16/lesson-181) |
+| 182 | [Login with Spring Security](/module-16/lesson-182) |
+| 183 | [Boards, tasks and tests in Spring](/module-16/lesson-183) |
+| 184 | [React and Spring together](/module-16/lesson-184) |
+
 ## Prerequisites and learning sequence
 
 - **You need:** basic programming knowledge, a Windows PC and a modern browser.
@@ -308,5 +318,6 @@ These are the npm releases as of 22 December 2026. Many online tutorials use old
 | React Hook Form | 7.94 |
 | Zod | 4.6 |
 | Hono (Project 5) | 5.0 |
+| Spring Boot (Module 16) | 4.2 |
 | Vitest | 5.1 |
 | Playwright | 1.66 |

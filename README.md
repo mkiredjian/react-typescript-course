@@ -23,8 +23,9 @@ A step-by-step course from first principles to production-ready React applicatio
 | 13. Security and clean code | 146–156 |
 | 14. Architecture, with Project 4 | 157–167 |
 | 15. Production, with Project 5 | 168–180 |
+| 16. Extra: the backend with Spring Boot | 181–184 |
 
-The course is complete: 180 lessons and 5 projects. The full roadmap is on the course site.
+The course is complete: 184 lessons and 5 projects. The full roadmap is on the course site.
 
 ## Run it on your computer
 

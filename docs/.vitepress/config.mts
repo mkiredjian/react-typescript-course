@@ -20,6 +20,7 @@ const moduleNames: Record<string, string> = {
   "module-13": "Module 13: Security and clean code",
   "module-14": "Module 14: Architecture",
   "module-15": "Module 15: Production",
+  "module-16": "Module 16: Extra, Spring Boot",
 };
 
 // The sidebar is built from the first heading of each lesson file.

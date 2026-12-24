@@ -1,6 +1,6 @@
 # Lesson 180: Project 5, testing and going online
 
-Module 15, Project 5. The goal is to test the complete app in a real browser, and to publish it. This is the last lesson of the course.
+Module 15, Project 5. The goal is to test the complete app in a real browser, and to publish it. This is the last lesson of the main course.
 
 <video controls preload="none" poster="/videos/lesson-180-demo-1.jpg" src="/videos/lesson-180-demo-1.mp4"></video>
 
@@ -297,7 +297,7 @@ For the backup, don't simply copy the file while the app is running. SQLite has 
 
 - **Changes in real time** with Server-Sent Events. The server sends "board X has changed", and the client calls `invalidateQueries`. This is one new route, and about 20 lines in React.
 - **PostgreSQL**: write `postgresStore.ts`, and add it to the contract test. When it is green, change one line in `main.ts`.
-- **Spring Boot instead of Hono**: the table with the API in Lesson 175 is the plan. The React part and the end-to-end tests stay the same. For you as a Java developer, this is the best exercise of all: the 12 end-to-end tests tell you when your version is finished.
+- **Spring Boot instead of Hono**: the table with the API in Lesson 175 is the plan. The React part and the end-to-end tests stay the same. For you as a Java developer, this is the best exercise of all: the 12 end-to-end tests tell you when your version is finished. Compare it with [Module 16](/module-16/lesson-181).
 
 ## 7. The end of Module 15
 
@@ -364,5 +364,7 @@ Answer without looking, and then open the solutions.
 2. **Read foreign code.** Take an open-source React project, and follow one click from the button to the server.
 3. **Then widen your view:** a framework with server rendering (Next.js or React Router in framework mode, Lesson 170), React Native for apps on phones, or your own component library with Storybook.
 4. **Come back.** Versions change, but the ideas stay: clear borders, one place for each state, types that make mistakes impossible, and tests that check what the user sees.
+
+**For Java developers,** there is an extra: [Module 16](/module-16/lesson-181) replaces the server of this project with Spring Boot.
 
 Thank you for staying until the end. Now go and build something.
