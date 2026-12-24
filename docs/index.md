@@ -3,6 +3,8 @@
 
 This course goes from first principles to production-ready React applications in 15 modules and 5 projects. It takes about 240 hours, or 6–7 months at 8–10 hours a week. Each lesson has its own page.
 
+**To read without the internet:** <a href="/react-with-typescript-course.pdf" target="_blank" download>download the whole course as a PDF</a> (1,314 pages, 21 MB). Live demos and videos are pictures there.
+
 [Start with Lesson 1 →](/module-1/lesson-01)
 
 ## Course roadmap

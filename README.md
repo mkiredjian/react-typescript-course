@@ -4,6 +4,8 @@ A step-by-step course from first principles to production-ready React applicatio
 
 **Read it online: https://react-typescript-course-mk.netlify.app**
 
+The whole course is also available as a [PDF](docs/public/react-with-typescript-course.pdf).
+
 ## Status
 
 | Module | Lessons |
